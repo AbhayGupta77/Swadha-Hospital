@@ -3,56 +3,263 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hello World</title>
-  <style>
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      background-color: #ffffff;
-      font-family: 'Segoe UI', system-ui, sans-serif;
-      color: #333333;
-    }
-
-    .container {
-      text-align: center;
-    }
-
-    h1 {
-      font-size: 3.5rem;
-      font-weight: 300;
-      letter-spacing: -0.02em;
-      color: #1a1a1a;
-    }
-
-    p {
-      margin-top: 1rem;
-      font-size: 1rem;
-      color: #888888;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-
-    .divider {
-      width: 40px;
-      height: 2px;
-      background-color: #1a1a1a;
-      margin: 1.5rem auto;
-    }
-  </style>
+  <meta name="description" content="Swadha Hospital — A leading Maternity &amp; Gynaecology hospital offering compassionate, expert care for every mother and family.">
+  <title>Swadha Hospital | Maternity &amp; Gynaecology</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <div class="container">
-    <h1>Hello, World!</h1>
-    <div class="divider"></div>
-    <p>Welcome to my website</p>
-  </div>
+
+  <!-- Skip to content -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ── Navbar ── -->
+  <header class="site-header">
+    <input type="checkbox" id="nav-toggle" aria-hidden="true">
+    <div class="nav-wrapper">
+      <a href="index.html" class="nav-logo" aria-label="Swadha Hospital home">
+        <img src="images/logo.svg" alt="Swadha Hospital logo" width="40" height="40">
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">Swadha Hospital</span>
+          <span class="nav-logo-tagline">Maternity &amp; Gynaecology</span>
+        </div>
+      </a>
+
+      <label for="nav-toggle" class="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="contact.html" class="btn-nav">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ── Main ── -->
+  <main id="main-content">
+
+    <!-- Hero -->
+    <section class="hero" aria-label="Welcome banner">
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-badge">✦ Trusted Since 2005</span>
+          <h1>Compassionate Care<br>for Every Mother</h1>
+          <p>Expert maternity and gynaecology services delivered with warmth, precision, and a commitment to the health of mothers and families.</p>
+          <div class="hero-actions">
+            <a href="contact.html" class="btn btn-white btn-lg">Book an Appointment</a>
+            <a href="services.html" class="btn btn-outline-white btn-lg">Our Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section aria-labelledby="why-heading">
+      <div class="container text-center">
+        <span class="section-label">Why Swadha</span>
+        <h2 id="why-heading" class="section-title">Why Families Choose Us</h2>
+        <p class="section-sub">We combine medical expertise with heartfelt care to make every patient's journey safe, comfortable, and empowering.</p>
+
+        <div class="why-grid">
+          <article class="card text-center">
+            <div class="card-icon" aria-hidden="true">🕐</div>
+            <h3>24/7 Care</h3>
+            <p>Round-the-clock emergency obstetric and gynaecological support so help is always available when you need it most.</p>
+          </article>
+          <article class="card text-center">
+            <div class="card-icon" aria-hidden="true">👩‍⚕️</div>
+            <h3>Expert Doctors</h3>
+            <p>A team of experienced obstetricians and gynaecologists with decades of combined clinical expertise.</p>
+          </article>
+          <article class="card text-center">
+            <div class="card-icon" aria-hidden="true">🏥</div>
+            <h3>Advanced NICU</h3>
+            <p>Level-2 Neonatal Intensive Care Unit equipped with the latest technology for the care of premature and critical newborns.</p>
+          </article>
+          <article class="card text-center">
+            <div class="card-icon" aria-hidden="true">💙</div>
+            <h3>Patient-First</h3>
+            <p>Every decision centres on your comfort, safety, and dignity — from the first consultation to post-delivery follow-up.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Snapshot -->
+    <section class="bg-light" aria-labelledby="services-heading">
+      <div class="container text-center">
+        <span class="section-label">What We Offer</span>
+        <h2 id="services-heading" class="section-title">Our Core Services</h2>
+        <p class="section-sub">Comprehensive care across all stages of maternity and women's health, delivered under one roof.</p>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="card-icon" aria-hidden="true">🤱</div>
+            <h3>Normal &amp; C-Section Delivery</h3>
+            <p>Safe, personalised birth plans supporting both natural delivery and caesarean sections with full surgical team support.</p>
+            <a href="services.html" class="btn btn-primary" style="margin-top:1rem;">Learn More</a>
+          </article>
+          <article class="service-card">
+            <div class="card-icon" aria-hidden="true">🔬</div>
+            <h3>High-Risk Pregnancy</h3>
+            <p>Specialised monitoring and intervention for pregnancies complicated by diabetes, hypertension, twins, or foetal anomalies.</p>
+            <a href="services.html" class="btn btn-primary" style="margin-top:1rem;">Learn More</a>
+          </article>
+          <article class="service-card">
+            <div class="card-icon" aria-hidden="true">⚕️</div>
+            <h3>Gynaecological Surgery</h3>
+            <p>Minimally-invasive laparoscopic procedures for fibroids, cysts, endometriosis, and other gynaecological conditions.</p>
+            <a href="services.html" class="btn btn-primary" style="margin-top:1rem;">Learn More</a>
+          </article>
+        </div>
+
+        <a href="services.html" class="btn btn-primary btn-lg" style="margin-top:2.5rem;">View All Services</a>
+      </div>
+    </section>
+
+    <!-- Doctors Teaser -->
+    <section aria-labelledby="doctors-heading">
+      <div class="container text-center">
+        <span class="section-label">Meet Our Team</span>
+        <h2 id="doctors-heading" class="section-title">Our Specialist Doctors</h2>
+        <p class="section-sub">Experienced, empathetic physicians dedicated to the highest standards of women's healthcare.</p>
+
+        <div class="doctors-grid" style="max-width:900px; margin:0 auto;">
+          <article class="doctor-card">
+            <div class="doctor-card-img-placeholder" role="img" aria-label="Dr. Priya Sharma photo">👩‍⚕️</div>
+            <div class="doctor-card-body">
+              <h3>Dr. Priya Sharma</h3>
+              <p class="doctor-degree">MBBS, MD (Obstetrics &amp; Gynaecology)</p>
+              <p class="doctor-spec">Senior Obstetrician &amp; Gynaecologist</p>
+            </div>
+          </article>
+          <article class="doctor-card">
+            <div class="doctor-card-img-placeholder" role="img" aria-label="Dr. Anita Verma photo">👩‍⚕️</div>
+            <div class="doctor-card-body">
+              <h3>Dr. Anita Verma</h3>
+              <p class="doctor-degree">MBBS, DGO, DNB</p>
+              <p class="doctor-spec">High-Risk Pregnancy Specialist</p>
+            </div>
+          </article>
+          <article class="doctor-card">
+            <div class="doctor-card-img-placeholder" role="img" aria-label="Dr. Rekha Nair photo">👩‍⚕️</div>
+            <div class="doctor-card-body">
+              <h3>Dr. Rekha Nair</h3>
+              <p class="doctor-degree">MBBS, MS (OBG), FMAS</p>
+              <p class="doctor-spec">Laparoscopic Gynaecologist</p>
+            </div>
+          </article>
+        </div>
+
+        <a href="doctors.html" class="btn btn-primary btn-lg" style="margin-top:2.5rem;">View All Doctors</a>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="bg-light" aria-labelledby="testimonials-heading">
+      <div class="container text-center">
+        <span class="section-label">Patient Stories</span>
+        <h2 id="testimonials-heading" class="section-title">What Our Patients Say</h2>
+        <p class="section-sub">Real experiences from the mothers and families we've had the privilege of caring for.</p>
+
+        <div class="grid-3">
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"The doctors and nurses at Swadha made my delivery experience so peaceful and reassuring. I couldn't have asked for better care during the most important moment of my life."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">👩</div>
+              <div class="author-info">
+                <strong>Meena Patel</strong>
+                <span>New Mother, 2024</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"My high-risk pregnancy was handled with such expertise and care. Dr. Verma monitored every detail and I delivered a healthy baby — I am forever grateful to the entire team."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">👩</div>
+              <div class="author-info">
+                <strong>Sushma Reddy</strong>
+                <span>Mother of Twins, 2024</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"The laparoscopic surgery for my fibroid was done so smoothly. Quick recovery, minimal pain, and the staff checked on me every step of the way. Highly recommend Swadha Hospital."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">👩</div>
+              <div class="author-info">
+                <strong>Fatima Khan</strong>
+                <span>Gynaecology Patient, 2023</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment CTA Banner -->
+    <section class="cta-banner" aria-label="Call to action">
+      <div class="container">
+        <h2>Ready to Take the Next Step?</h2>
+        <p>Schedule a consultation with our specialists today. We are here for you, every step of the way.</p>
+        <a href="contact.html" class="btn btn-white btn-lg">Contact Us</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <img src="images/logo.svg" alt="Swadha Hospital logo" width="36" height="36">
+          <span class="footer-logo-text">Swadha Hospital</span>
+        </div>
+        <p>A dedicated centre of excellence in Maternity &amp; Gynaecology, committed to delivering compassionate, evidence-based care for women and their families.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          <div class="footer-contact-item">
+            <span class="icon" aria-hidden="true">📍</span>
+            <span>123 Health Avenue, Medical District, Pune – 411001, Maharashtra</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon" aria-hidden="true">📞</span>
+            <span><a href="tel:+912012345678">+91 20 1234 5678</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon" aria-hidden="true">✉️</span>
+            <span><a href="mailto:info@swadhahospital.in">info@swadhahospital.in</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon" aria-hidden="true">🕐</span>
+            <span>Emergency: 24/7 &nbsp;|&nbsp; OPD: 9am–6pm</span>
+          </div>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Swadha Hospital. All rights reserved. | Designed with care.</p>
+    </div>
+  </footer>
+
 </body>
 </html>

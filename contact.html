@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Swadha Hospital — book an appointment, find our address, call our 24/7 emergency line, or send us a message online.">
+  <title>Contact Us | Swadha Hospital</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ── Navbar ── -->
+  <header class="site-header">
+    <input type="checkbox" id="nav-toggle" aria-hidden="true">
+    <div class="nav-wrapper">
+      <a href="index.html" class="nav-logo" aria-label="Swadha Hospital home">
+        <img src="images/logo.svg" alt="Swadha Hospital logo" width="40" height="40">
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">Swadha Hospital</span>
+          <span class="nav-logo-tagline">Maternity &amp; Gynaecology</span>
+        </div>
+      </a>
+
+      <label for="nav-toggle" class="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="contact.html" class="btn-nav active">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ── Main ── -->
+  <main id="main-content">
+
+    <!-- Page Hero -->
+    <section class="page-hero" aria-label="Contact hero">
+      <div class="container page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> &rsaquo; Contact Us
+        </nav>
+        <h1>Get in Touch</h1>
+        <p>We're here to help. Book an appointment or reach out with any questions.</p>
+      </div>
+    </section>
+
+    <!-- Contact Grid -->
+    <section aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading" class="section-title" style="margin-bottom:2rem;">Contact &amp; Appointment</h2>
+        <div class="contact-grid">
+
+          <!-- Info block -->
+          <div class="contact-info-block">
+            <h2 style="font-size:1.3rem;">Our Information</h2>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">📍</div>
+              <div>
+                <h4>Address</h4>
+                <address style="font-style:normal;">
+                  <p>123 Health Avenue, Medical District<br>
+                  Pune – 411001, Maharashtra, India</p>
+                </address>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">📞</div>
+              <div>
+                <h4>Phone</h4>
+                <p><a href="tel:+912012345678" style="color:var(--primary); font-weight:600;">+91 20 1234 5678</a></p>
+                <p style="font-size:0.85rem; color:var(--text-mid);">Emergency: <a href="tel:+919876543210" style="color:var(--danger); font-weight:600;">+91 98765 43210</a></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">✉️</div>
+              <div>
+                <h4>Email</h4>
+                <p><a href="mailto:info@swadhahospital.in" style="color:var(--primary);">info@swadhahospital.in</a></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">🕐</div>
+              <div>
+                <h4>Working Hours</h4>
+                <table class="hours-table" aria-label="Working hours">
+                  <tbody>
+                    <tr>
+                      <td>Monday – Saturday</td>
+                      <td>9:00 AM – 6:00 PM</td>
+                    </tr>
+                    <tr>
+                      <td>Sunday</td>
+                      <td>10:00 AM – 2:00 PM</td>
+                    </tr>
+                    <tr>
+                      <td>Emergency</td>
+                      <td><strong style="color:var(--danger);">24 / 7</strong></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Emergency Banner -->
+            <div class="emergency-banner" role="alert">
+              <span class="emergency-icon" aria-hidden="true">🚨</span>
+              <div class="emergency-text">
+                <h3>24/7 Emergency</h3>
+                <p>For obstetric or gynaecological emergencies call us immediately:</p>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form block -->
+          <div class="contact-form-block">
+            <h2 style="font-size:1.3rem;">Book an Appointment</h2>
+
+            <!-- Replace YOUR_FORMSPREE_ID with your actual Formspree endpoint -->
+            <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" novalidate aria-label="Appointment booking form">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name <span aria-hidden="true" style="color:var(--danger);">*</span></label>
+                  <input type="text" id="name" name="name" placeholder="Your full name" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number <span aria-hidden="true" style="color:var(--danger);">*</span></label>
+                  <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required autocomplete="tel">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+              </div>
+
+              <div class="form-group">
+                <label for="department">Department / Specialty <span aria-hidden="true" style="color:var(--danger);">*</span></label>
+                <select id="department" name="department" required>
+                  <option value="" disabled selected>Select a department</option>
+                  <optgroup label="Maternity">
+                    <option value="antenatal">Antenatal Care</option>
+                    <option value="delivery">Normal / C-Section Delivery</option>
+                    <option value="high-risk">High-Risk Pregnancy</option>
+                    <option value="postnatal">Postnatal Care</option>
+                    <option value="lactation">Lactation Counselling</option>
+                  </optgroup>
+                  <optgroup label="Gynaecology">
+                    <option value="pcos">PCOS / PCOD</option>
+                    <option value="endo">Endometriosis</option>
+                    <option value="fibroids">Uterine Fibroids</option>
+                    <option value="laparoscopy">Laparoscopic Surgery</option>
+                    <option value="hysterectomy">Hysterectomy</option>
+                    <option value="infertility">Infertility Management</option>
+                  </optgroup>
+                  <optgroup label="Diagnostics">
+                    <option value="ultrasound">Ultrasound / Sonography</option>
+                    <option value="lab">Laboratory Tests</option>
+                  </optgroup>
+                  <option value="other">Other / General Enquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message / Symptoms</label>
+                <textarea id="message" name="message" placeholder="Briefly describe your concern or any questions you have…"></textarea>
+              </div>
+
+              <!-- Honeypot for spam prevention -->
+              <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+              <input type="hidden" name="_subject" value="New Appointment Request — Swadha Hospital">
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Send Appointment Request</button>
+
+              <p style="margin-top:0.75rem; font-size:0.8rem; color:var(--text-mid); text-align:center;">
+                We typically respond within 2–4 hours during working hours. For emergencies, please call directly.
+              </p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Map -->
+    <section aria-labelledby="map-heading" style="padding-top:0;">
+      <div class="container">
+        <h2 id="map-heading" class="section-title" style="margin-bottom:1.25rem;">Find Us</h2>
+        <div class="map-wrapper">
+          <!-- Replace with your actual Google Maps embed URL for the hospital location -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121058.9357796254!2d73.7278329!3d18.5204303!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf2e67461101%3A0x828d43bf9d9ee343!2sPune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            width="600"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Swadha Hospital location on Google Maps"
+            aria-label="Map showing Swadha Hospital location in Pune">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <img src="images/logo.svg" alt="Swadha Hospital logo" width="36" height="36">
+          <span class="footer-logo-text">Swadha Hospital</span>
+        </div>
+        <p>A dedicated centre of excellence in Maternity &amp; Gynaecology, committed to delivering compassionate, evidence-based care for women and their families.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          <div class="footer-contact-item">
+            <span class="icon" aria-hidden="true">📍</span>
+            <span>123 Health Avenue, Medical District, Pune – 411001, Maharashtra</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon" aria-hidden="true">📞</span>
+            <span><a href="tel:+912012345678">+91 20 1234 5678</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon" aria-hidden="true">✉️</span>
+            <span><a href="mailto:info@swadhahospital.in">info@swadhahospital.in</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon" aria-hidden="true">🕐</span>
+            <span>Emergency: 24/7 &nbsp;|&nbsp; OPD: 9am–6pm</span>
+          </div>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Swadha Hospital. All rights reserved. | Designed with care.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
